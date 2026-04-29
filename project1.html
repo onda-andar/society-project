@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Причины подростковой преступности и профилактика</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: #e5efff;
+            background: radial-gradient(circle at top left, #101a2f 0, #050816 45%, #02030a 100%);
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        .top-accent {
+            height: 3px;
+            width: 100%;
+            background: linear-gradient(90deg, #38bdf8, #4f46e5, #a855f7);
+        }
+
+        .header {
+            padding: 28px 0 20px;
+        }
+
+        .header h1 {
+            margin: 10px 0 6px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            margin: 0;
+            font-size: 14px;
+            color: rgba(226, 232, 255, 0.75);
+        }
+
+        .breadcrumb-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 12px;
+            font-size: 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 255, 0.4);
+            background: radial-gradient(circle at top left,
+                rgba(56, 189, 248, 0.35), rgba(15, 23, 42, 0.9));
+            color: #e0f2fe;
+        }
+
+        .main { padding: 8px 0 32px; }
+
+        .rule-card {
+            margin-bottom: 18px;
+            padding: 18px 18px 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(148, 163, 255, 0.35);
+            background:
+                radial-gradient(circle at top left,
+                    rgba(56, 189, 248, 0.16), transparent 60%),
+                radial-gradient(circle at bottom right,
+                    rgba(30, 64, 175, 0.25), rgba(15, 23, 42, 0.95));
+            box-shadow:
+                0 18px 40px rgba(15, 23, 42, 0.95),
+                0 0 0 1px rgba(15, 23, 42, 0.9);
+        }
+
+        .rule-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            gap: 10px;
+        }
+
+        .rule-title {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .rule-index {
+            font-size: 15px;
+            color: rgba(148, 163, 255, 0.9);
+        }
+
+        .rule-tag {
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            border: 1px solid rgba(56, 189, 248, 0.6);
+            color: #e0f2fe;
+            background: radial-gradient(circle at top left,
+                rgba(56, 189, 248, 0.4), rgba(15, 23, 42, 0.95));
+            white-space: nowrap;
+        }
+
+        .rule-tag-soft {
+            border-color: rgba(129, 140, 248, 0.65);
+            background: radial-gradient(circle at top left,
+                rgba(129, 140, 248, 0.45), rgba(15, 23, 42, 0.96));
+        }
+
+        .rule-content p {
+            margin: 4px 0 8px;
+            font-size: 15px;
+            line-height: 1.55;
+            color: rgba(226, 232, 255, 0.9);
+        }
+
+        .rule-content ul {
+            margin: 6px 0 0 18px;
+            padding: 0;
+        }
+
+        .rule-content li {
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+
+        .quiz-box {
+            margin-top: 14px;
+            padding: 12px 12px 14px;
+            border-radius: 14px;
+            background: radial-gradient(circle at top left,
+                rgba(56, 189, 248, 0.16), rgba(15, 23, 42, 0.96));
+            border: 1px solid rgba(56, 189, 248, 0.4);
+        }
+
+        .quiz-title {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #bfdbfe;
+        }
+
+        .quiz-text {
+            font-size: 13px;
+            margin: 0 0 10px;
+            color: rgba(226, 232, 255, 0.9);
+        }
+
+        .source-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #bae6fd;
+            text-decoration: none;
+            padding: 4px 9px;
+            border-radius: 999px;
+            border: 1px solid rgba(56, 189, 248, 0.6);
+            background: radial-gradient(circle at top left,
+                rgba(56, 189, 248, 0.35), rgba(15, 23, 42, 0.98));
+            margin-top: 4px;
+        }
+
+        .source-link:hover {
+            filter: brightness(1.1);
+        }
+
+        .sources-list {
+            margin: 6px 0 0 18px;
+            padding: 0;
+        }
+
+        .sources-list li {
+            margin-bottom: 6px;
+            font-size: 13px;
+        }
+
+        button {
+            padding: 8px 18px;
+            border-radius: 999px;
+            border: none;
+            background: linear-gradient(90deg, #38bdf8, #4f46e5);
+            color: #e5efff;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.9);
+            transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+        }
+
+        button:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.07);
+            box-shadow: 0 14px 35px rgba(56, 189, 248, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.9);
+        }
+
+        .footer {
+            padding: 14px 0 20px;
+            text-align: center;
+            font-size: 13px;
+            color: rgba(148, 163, 184, 0.9);
+            border-top: 1px solid rgba(15, 23, 42, 0.95);
+            background: radial-gradient(circle at top,
+                rgba(15, 23, 42, 0.98), rgba(3, 7, 18, 1));
+        }
+
+        @media (min-width: 900px) {
+            .rule-card { padding: 20px 22px 22px; }
+            .header h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-accent"></div>
+
+    <header class="header wrap">
+        <div class="breadcrumb-pill">Проект по обществознанию • 8В класс</div>
+        <h1>Причины подростковой преступности и профилактика</h1>
+        <p class="subtitle">
+            МБОУ СОШ №30, г. Кострома • Соколов Елисей, Мирзаханов Ислам
+        </p>
+    </header>
+
+    <main class="wrap main">
+        <!-- 1. Введение -->
+        <section class="rule-card" id="intro">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">1.0</span>
+                    <span>Введение</span>
+                </div>
+                <div class="rule-tag">Общая информация</div>
+            </div>
+            <div class="rule-content">
+                <p>
+                    Подростковая преступность — одна из серьёзных социальных и правовых проблем,
+                    так как связана с нарушением закона несовершеннолетними и влияет на их дальнейшую жизнь,
+                    репутацию, отношения в семье и возможности образования и трудоустройства.
+                </p>
+                <p>
+                    Под подростковой преступностью понимают совокупность противоправных деяний,
+                    совершаемых лицами до 18 лет, включая как уголовные преступления, так и административные
+                    правонарушения. Важно различать степень общественной опасности деяний и виды ответственности,
+                    чтобы понимать, какие поступки считаются преступлениями, а какие — административными нарушениями.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Авторы -->
+        <section class="rule-card" id="authors">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">2.0</span>
+                    <span>Авторы и учебные данные</span>
+                </div>
+                <div class="rule-tag rule-tag-soft">Проект</div>
+            </div>
+            <div class="rule-content">
+                <p><b>Авторы:</b> Соколов Елисей, Мирзаханов Ислам.</p>
+                <p><b>Класс:</b> 8В.</p>
+                <p><b>Образовательное учреждение:</b> МБОУ СОШ №30, г. Кострома.</p>
+                <p><b>Предмет:</b> Обществознание, 2026 год.</p>
+            </div>
+        </section>
+
+        <!-- 3. Статистика преступности -->
+        <section class="rule-card" id="stats">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">3.0</span>
+                    <span>Современная криминальная обстановка</span>
+                </div>
+                <div class="rule-tag">Статистика</div>
+            </div>
+            <div class="rule-content">
+                <p>
+                    МВД России регулярно публикует статистические сведения о состоянии преступности
+                    в стране. В материалах за 2025 год отмечается небольшой общий рост зарегистрированных
+                    преступлений по сравнению с предыдущим годом, но при этом фиксируется снижение числа
+                    преступлений против личности и ряда имущественных преступлений (разбоев, грабежей,
+                    краж, включая квартирные и кражи автомобилей).
+                </p>
+                <p>
+                    Официальные обзоры позволяют увидеть динамику: какие виды преступлений сокращаются,
+                    а какие, наоборот, остаются на высоком уровне. Для подростков важно понимать, что
+                    статистика — это не просто цифры: за каждым показателем стоят реальные люди, пострадавшие
+                    от противоправных деяний.
+                </p>
+                <p>
+                    Ознакомиться с актуальными данными можно на сайте МВД России в разделе
+                    «Статистика» — «Криминальная обстановка».
+                </p>
+                <a class="source-link" href="https://мвд.рф" target="_blank" rel="noopener noreferrer">
+                    Официальный сайт МВД России — раздел статистики
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. Причины -->
+        <section class="rule-card" id="reasons">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">4.0</span>
+                    <span>Причины подростковой преступности</span>
+                </div>
+                <div class="rule-tag">Факторы риска</div>
+            </div>
+            <div class="rule-content">
+                <p>
+                    Исследователи и практики выделяют комплекс причин, которые могут приводить
+                    к правонарушениям среди подростков. Ни одна причина сама по себе не делает человека
+                    преступником, но их сочетание усиливает риск нарушения закона.
+                </p>
+                <ul>
+                    <li>Неблагополучная семейная обстановка, отсутствие внимания и контроля со стороны родителей.</li>
+                    <li>Низкий уровень правовой культуры и незнание последствий противоправного поведения.</li>
+                    <li>Злоупотребление алкоголем, никотином и иными психоактивными веществами.</li>
+                </ul>
+                <p>
+                    Работа по профилактике должна быть направлена на снижение влияния этих факторов:
+                    укрепление семьи, поддержку позитивного окружения и развитие у подростков правосознания.
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. Возраст и виды ответственности -->
+        <section class="rule-card" id="law">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">5.0</span>
+                    <span>Возраст уголовной и административной ответственности</span>
+                </div>
+                <div class="rule-tag rule-tag-soft">Право</div>
+            </div>
+            <div class="rule-content">
+                <p>
+                    В Российской Федерации возраст наступления уголовной ответственности установлен
+                    Уголовным кодексом. По общему правилу уголовная ответственность наступает с 16 лет,
+                    однако за ряд тяжких преступлений (например, убийство, тяжкий вред здоровью, кража,
+                    грабёж, разбой, терроризм) она может наступать уже с 14 лет.
+                </p>
+                <p>
+                    Административная ответственность регулируется Кодексом об административных
+                    правонарушениях. Как правило, она наступает с 16 лет. При этом в ряде случаев
+                    при правонарушениях несовершеннолетних применяются меры комиссии по делам
+                    несовершеннолетних, а штраф может быть взыскан с родителей или законных представителей.
+                </p>
+                <p>
+                    Подробные разъяснения о возрасте уголовной ответственности можно найти
+                    на официальном сайте МВД России в тематических материалах, а о видах
+                    административной ответственности для подростков — в специальных памятках.
+                </p>
+                <a class="source-link" href="https://мвд.рф" target="_blank" rel="noopener noreferrer">
+                    МВД России — материалы о возрасте уголовной ответственности
+                </a>
+                <a class="source-link" href="https://44.мвд.рф" target="_blank" rel="noopener noreferrer">
+                    Памятка об административной ответственности для несовершеннолетних (УМВД по Костромской области)
+                </a>
+            </div>
+        </section>
+
+        <!-- 6. Профилактика -->
+        <section class="rule-card" id="prevention">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">6.0</span>
+                    <span>Профилактика подростковой преступности</span>
+                </div>
+                <div class="rule-tag">Профилактика</div>
+            </div>
+            <div class="rule-content">
+                <p>
+                    Профилактика подростковой преступности — это система мер, направленных на предупреждение
+                    правонарушений и формирование у подростков ответственного поведения. Важно, чтобы в ней
+                    участвовали семья, школа, правоохранительные органы и сами несовершеннолетние.
+                </p>
+                <ul>
+                    <li>Правовое просвещение: уроки, классные часы, встречи с представителями правоохранительных органов.</li>
+                    <li>Поддержка семьи, оказавшейся в трудной жизненной ситуации, и помощь подросткам «группы риска».</li>
+                    <li>Развитие системы дополнительного образования: спорт, творчество, волонтёрство, школьное самоуправление.</li>
+                    <li>Формирование в коллективе атмосферы уважения, недопустимости травли и дискриминации.</li>
+                    <li>Ответственное отношение к информации в интернете и критическое мышление по отношению к контенту.</li>
+                </ul>
+
+              </div>
+        </section>
+
+        <!-- 7. Заключение + ссылки на источники -->
+        <section class="rule-card" id="conclusion">
+            <div class="rule-card-header">
+                <div class="rule-title">
+                    <span class="rule-index">7.0</span>
+                    <span>Заключение и источники</span>
+                </div>
+                <div class="rule-tag rule-tag-soft">Выводы</div>
+            </div>
+            <div class="rule-content">
+                <p>
+                    Подростковая преступность не возникает внезапно: ей часто предшествуют семейные трудности,
+                    конфликты в коллективе, безнадзорность, незнание закона. Чем раньше начинается профилактика
+                    и правовое воспитание, тем выше шанс, что подросток сделает осознанный выбор в пользу
+                    законного и безопасного поведения.
+                </p>
+                <p>
+                    Важно помнить, что обращение за помощью — это не слабость, а шаг к решению проблемы.
+                    При возникновении сложных ситуаций подросток может обратиться к родителям, педагогам,
+                    школьному психологу или в правоохранительные органы.
+                </p>
+                <p><b>Использованные официальные источники:</b></p>
+                <ul class="sources-list">
+                    <li>
+                        МВД России. Информация и статистические сведения о состоянии преступности
+                        (раздел «Криминальная обстановка»).
+                    </li>
+                    <li>
+                        Материалы МВД России о возрасте, с которого наступает уголовная ответственность
+                        для несовершеннолетних.
+                    </li>
+                    <li>
+                        Памятки для несовершеннолетних об административной ответственности
+                        (в том числе материалы региональных управлений МВД, например УМВД по Костромской области).
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>Проект «Причины подростковой преступности и профилактика» • 8В класс • 2026</span>
+    </footer>
+</body>
+</html>
